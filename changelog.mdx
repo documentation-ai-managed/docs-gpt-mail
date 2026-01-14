@@ -1,0 +1,150 @@
+---
+title: Changelog
+description: Track the latest updates, improvements, and fixes in GPT Mail to stay informed about new features.
+---
+
+## Recent Updates
+
+Stay current with GPT Mail's evolution. Review the latest releases below to see new capabilities, performance boosts, and resolved issues.
+
+<Update label="2024-10-15" description="v1.3.0" tags={["feature", "improvement"]}>
+
+## New Features
+
+- AI-powered email drafting: Generate personalized responses using natural language prompts.
+- Smart categorization: Automatically sort incoming emails into custom folders based on content analysis.
+- Integration with `https://calendar.example.com`: Schedule meetings directly from email threads.
+
+## Improvements
+
+- Reduced latency by 40% for email processing, now `<100ms` average.
+- Enhanced search with semantic matching for better result relevance.
+
+## Bug Fixes
+
+- Fixed intermittent failures when attaching files `>50MB`.
+- Resolved sync issues with IMAP servers during high-volume sessions.
+
+</Update>
+
+<Update label="2024-09-20" description="v1.2.0" tags={["bugfix", "security"]}>
+
+## Security Enhancements
+
+- Added end-to-end encryption for all outbound emails.
+- Implemented rate limiting to prevent abuse of AI generation endpoints.
+
+## Bug Fixes
+
+- Corrected email threading display errors in threaded conversations.
+- Patched vulnerability in webhook handling at `https://your-webhook-url.com/webhook`.
+
+## Improvements
+
+- Optimized memory usage for large mailboxes, supporting `>10,000` emails without slowdowns.
+
+</Update>
+
+<Update label="2024-08-10" description="v1.1.0" tags={["feature", "breaking"]}>
+
+## New Features
+
+- Voice-to-text transcription for audio attachments.
+- Custom AI personas for tailoring response styles (e.g., professional, casual).
+
+## Breaking Changes
+
+- Updated API endpoint from `/v1/generate` to `/v2/generate`. Migrate your integrations.
+
+## Bug Fixes
+
+- Fixed crash on invalid JSON in email metadata.
+
+</Update>
+
+## Upgrade to the Latest Version
+
+Follow these steps to update GPT Mail and access the newest features.
+
+<Steps>
+  <Step title="Check Current Version" icon="package">
+
+    Run this command in your terminal:
+
+````bash
+gpt-mail --version
+````
+
+  </Step>
+  <Step title="Backup Configuration" icon="database">
+
+    Export your settings:
+
+````bash
+gpt-mail config export > backup.json
+````
+
+  </Step>
+  <Step title="Update Package" icon="download">
+
+    <Tabs>
+      <Tab title="npm" icon="package">
+````bash
+npm install gpt-mail@latest
+````
+      </Tab>
+      <Tab title="yarn" icon="package">
+````bash
+yarn add gpt-mail@latest
+````
+      </Tab>
+    </Tabs>
+
+  </Step>
+  <Step title="Verify Update" icon="check-circle">
+
+    Restart the service and test:
+
+````bash
+gpt-mail start --test
+````
+
+  </Step>
+</Steps>
+
+<Callout kind="tip">
+  Subscribe to updates via email at `https://dashboard.example.com/notifications` to get release notes automatically.
+</Callout>
+
+## Upcoming Features
+
+Preview what's next for GPT Mail. These roadmap items help you plan integrations.
+
+<Columns cols={2}>
+  <Card title="Q4 2024: Multi-Language AI" icon="globe" href="#">
+
+    Full support for 20+ languages in email drafting and translation.
+
+  </Card>
+  <Card title="Q1 2025: Advanced Analytics" icon="bar-chart-3" href="#">
+
+    Track email open rates and engagement with AI insights.
+
+  </Card>
+  <Card title="Q2 2025: Team Collaboration" icon="users" href="#">
+
+    Shared inboxes and real-time co-editing of drafts.
+
+  </Card>
+  <Card title="Request Features" icon="sparkle" href="https://github.com/gpt-mail/feedback" target="_blank">
+
+    Submit ideas on GitHub.
+
+  </Card>
+</Columns>
+
+<Expandable title="Detailed Roadmap" default-open="false">
+
+View the full public roadmap on GitHub, including milestones and priorities.
+
+</Expandable>

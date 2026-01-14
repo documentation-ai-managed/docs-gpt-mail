@@ -1,0 +1,107 @@
+---
+title: Introduction to GPT Mail
+description: Discover GPT Mail, a powerful documentation management platform designed to help you organize and streamline all your project documentation needs.
+---
+
+## Overview
+
+GPT Mail empowers you to centralize and manage your project documentation effortlessly. You create structured spaces for docs, collaborate with teams, and leverage AI-powered search to find information instantly. Say goodbye to scattered files and hello to organized knowledge bases that scale with your projects.
+
+<Callout kind="info">
+  GPT Mail integrates seamlessly with your existing tools, supporting Markdown, APIs, and version control for ultimate flexibility.
+</Callout>
+
+## Key Features
+
+GPT Mail offers powerful tools to transform how you handle documentation. Explore these core capabilities:
+
+<Columns cols={3}>
+  <Card title="Document Organization" icon="book-open" href="#organization">
+    Group docs into projects, folders, and tags. Search with AI precision across all content.
+  </Card>
+  <Card title="Project Management" icon="settings" href="#management">
+    Track versions, assign roles, and set permissions. Automate workflows for teams.
+  </Card>
+  <Card title="Collaboration" icon="users" href="#collaboration">
+    Real-time editing, comments, and notifications keep everyone aligned.
+  </Card>
+</Columns>
+
+## Quick Start
+
+Get up and running with GPT Mail in minutes. Follow these steps to create your first documentation space.
+
+<Steps>
+  <Step title="Sign Up" icon="user-plus">
+    Visit `https://dashboard.example.com` and create your account using email or OAuth.
+
+    <Callout kind="tip">
+      Use your work email for team invites.
+    </Callout>
+  </Step>
+  <Step title="Create a Project" icon="plus">
+    Click "New Project" and name it, like "My App Docs". Add a description for context.
+  </Step>
+  <Step title="Upload Documents" icon="upload">
+    Drag and drop Markdown files or connect your Git repo. GPT Mail auto-generates structure.
+  </Step>
+  <Step title="Organize and Share" icon="share-2">
+    Add tags, invite collaborators, and publish your space. Access via `https://docs.example.com/your-project`.
+  </Step>
+</Steps>
+
+For API access, configure your key like this:
+
+<CodeGroup tabs="JavaScript,Python">
+  ```javascript
+  const apiKey = 'YOUR_API_KEY';
+  const response = await fetch('https://api.example.com/v1/docs', {
+    headers: { Authorization: `Bearer ${apiKey}` }
+  });
+  ```
+  ```python
+  import requests
+  api_key = 'YOUR_API_KEY'
+  response = requests.get('https://api.example.com/v1/docs', headers={
+      'Authorization': f'Bearer {api_key}'
+  })
+  ```
+</CodeGroup>
+
+## Next Steps
+
+Dive deeper into GPT Mail with these guides:
+
+<Columns cols={2}>
+  <Card title="Quickstart" icon="zap" href="/quickstart">
+    Set up your first full project and explore advanced features.
+  </Card>
+  <Card title="Authentication" icon="lock" href="/authentication">
+    Secure your docs with API keys and OAuth.
+  </Card>
+  <Card title="Configuration" icon="settings" href="/configuration">
+    Customize workflows and integrations.
+  </Card>
+  <Card title="Changelog" icon="git-branch" href="/changelog">
+    Stay updated with the latest releases.
+  </Card>
+</Columns>
+
+<Callout kind="tip">
+  Start with the Quickstart guide to build your first documentation space today. Need help? Check the [support section](https://docs.example.com/help).
+</Callout>
+
+## Advanced Usage
+
+<Expandable title="AI-Powered Search" default-open="false">
+
+GPT Mail uses AI to understand context. Query like "find setup guide for React" to get precise results.
+
+```javascript
+// Example API search
+const results = await fetch('https://api.example.com/v1/search?q=React+setup', {
+  headers: { Authorization: `Bearer YOUR_API_KEY` }
+});
+```
+
+</Expandable>
